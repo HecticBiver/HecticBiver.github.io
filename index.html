@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joseph Abdulazeez</title>
+<meta name="claude:search" content="Personal portfolio website of Joseph Abdulazeez, a software engineer studying cyber security. Shows project links, skills, work experience, certifications and contact details. The owner can add, edit and remove project links on the page. Sky blue, with an illustrated front door that visitors click to open and close, drifting clouds and moving waves. Also called a CV site, resume site or personal homepage.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap">
+<style id="css">
+:root{color-scheme:light dark;--sky:light-dark(#8fd0ff,#0c2560);--low:light-dark(#c9e9ff,#1c448f);--bg:light-dark(#ffffff,#081a45);--ink:light-dark(#0a2463,#eaf4ff);--soft:light-dark(#3d5488,#b3c9ee);--line:light-dark(#c5ddf5,#24427f);--deep:light-dark(#1557d6,#123a94);--sun:#ffd34d;--link:light-dark(#1250c8,#93ccff);
+--wall:light-dark(#2f7bee,#1b4aa8);--wall2:light-dark(#2468d6,#153d90);--trim:light-dark(#ffffff,#bcd8ff);--door:light-dark(#0f3fa6,#2a63cc);--door2:light-dark(#0b3188,#1f51b0);--rock:light-dark(#6fb4ef,#183a80);--path:light-dark(#5aa8ee,#12306f);--cloud:light-dark(#ffffffc4,#bcd8ff24);--leaf:light-dark(#1f9d78,#1b7f6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px);font-weight:700}h2{font-size:clamp(30px,3.6vw,42px);font-weight:700}h3{font-size:22px;font-weight:600}
+p{margin:0;max-width:62ch}a{color:var(--link)}ul{margin:0;padding:0;list-style:none}
+.in{max-width:1180px;margin:auto}.band{padding:clamp(48px,7vw,92px) max(5vw,18px)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--ink);color:var(--bg);font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* first screen */
+.hero{background:linear-gradient(var(--sky),var(--low));padding:0 max(5vw,18px);overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:34px;background:var(--path)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-top:14px}
+nav b{font:700 20px Gabarito,sans-serif;margin-right:auto}nav a{color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:end}
+.say{align-self:center;position:relative;z-index:2;padding:36px 0 80px;display:grid;gap:22px}.say p{font-size:19px;max-width:44ch}.go{display:flex;flex-wrap:wrap;gap:12px}
+.scene{display:block;width:100%;height:auto;position:relative;z-index:1;overflow:visible}
+@media(max-width:680px){.split{grid-template-columns:minmax(0,1fr);gap:0}.say{padding:28px 0 8px}.scene{max-width:440px;margin:auto}nav b{width:100%}nav{gap:0 20px}}
+/* work */
+.head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:32px}.head p{color:var(--soft);margin-top:10px}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.job{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:20px;background:light-dark(#e2f2ff,#10295f);min-height:210px}
+.job:first-child{background:var(--deep);color:#fff}.job h3{font-size:26px}.job h3 a{color:inherit;text-decoration:none;overflow-wrap:anywhere}.job h3 a::after{content:"";position:absolute;inset:0;border-radius:20px}.job:hover h3 a{text-decoration:underline}
+.job .kind{font-weight:600;font-size:15px}.job .host{margin-top:auto;padding-top:14px;font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.job button{position:absolute;z-index:1;top:14px;right:14px;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--bg);color:var(--ink);font:600 15px Figtree,sans-serif;cursor:pointer}
+.job.can .kind{padding-right:80px}.none{color:var(--soft)}
+#say{margin-top:16px;font-weight:600}
+dialog{width:min(540px,calc(100vw - 28px));max-height:calc(100% - 28px);border:0;border-radius:22px;padding:26px;background:var(--bg);color:var(--ink);overflow:auto}dialog::backdrop{background:#04143acc}
+form{display:grid;gap:16px}label{display:grid;gap:6px;font-weight:600}label small{font-weight:400;font-size:14px;color:var(--soft)}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px Figtree,sans-serif}textarea{min-height:92px;resize:vertical}
+.tick{display:flex;align-items:center;gap:12px;min-height:44px}.tick input{width:22px;min-height:22px;height:22px;accent-color:var(--deep)}
+#err{color:light-dark(#b3142f,#ffb3bf);font-weight:600}.acts{display:flex;flex-wrap:wrap;gap:10px}#rm{margin-left:auto;background:none;color:light-dark(#b3142f,#ffb3bf);padding:0 8px}
+/* skills */
+.sk{background:var(--deep);color:#fff}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:36px}
+.cols h3{padding-bottom:12px;border-bottom:3px solid var(--sun);margin-bottom:12px}.cols li{padding:7px 0;font-size:18px}
+/* experience */
+.role{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,190px);gap:12px 36px;padding:32px 0;border-top:2px solid var(--line)}
+.when{font-weight:600}.when span,.role h3+p{color:var(--soft);font-weight:400}.when span{display:block}
+.role ul{margin-top:14px;display:grid;gap:8px}.role li{padding-left:20px;position:relative;max-width:62ch}.role li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:light-dark(#4aa9f5,#6fbcff)}
+.fig b{display:block;font:700 48px/1 Gabarito,sans-serif;color:var(--link)}.fig{font-size:15px}
+/* certificates */
+.ce{background:var(--low)}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;margin-top:36px}.two h3{margin-bottom:14px}
+.two li{padding:13px 0;border-top:2px solid light-dark(#0a246322,#ffffff2b);font-size:18px}
+.steps li{border:0;padding:0 0 26px 44px;position:relative}.steps li::before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:4px solid var(--ink);background:var(--low)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:9px;top:25px;bottom:-3px;width:4px;background:var(--ink)}.steps .ok::before{background:var(--sun)}.steps small{display:block;font-size:15px}
+/* contact */
+.co{background:var(--sun);color:#0a2463}.co a{color:inherit}.co .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:end}.co p{margin-top:12px}.mail{display:inline-block;margin-top:22px;font:700 clamp(20px,3.4vw,34px)/1.2 Gabarito,sans-serif;overflow-wrap:anywhere}
+.co .btn{background:#0a2463;color:#fff}.co :focus-visible{outline-color:#0a2463}
+@media(max-width:820px){.role{grid-template-columns:minmax(0,1fr)}.fig{display:flex;align-items:baseline;gap:12px}.fig b{font-size:36px}.cols,.two{grid-template-columns:minmax(0,1fr)}.co .in{grid-template-columns:minmax(0,1fr);justify-items:start}}
+/* motion */
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.cloud{fill:var(--cloud);animation:drift 80s linear infinite}@keyframes drift{from{transform:translateX(-980px)}to{transform:translateX(760px)}}
+.lamp{transform-origin:388px 210px;animation:swing 5s ease-in-out infinite alternate}@keyframes swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.lf{transform-origin:560px 522px;animation:sway 4.5s ease-in-out infinite alternate}.lf:nth-child(2){animation-duration:6s;animation-delay:-2s}.lf:nth-child(3){animation-duration:5.2s;animation-delay:-3.5s}@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+.code path{transform-box:fill-box;transform-origin:0 50%;animation:type 9s cubic-bezier(.3,0,.3,1) infinite both}.code path:nth-child(2){animation-name:type2}.code path:nth-child(3){animation-name:type3}.code path:nth-child(4){animation-name:type4}
+@keyframes type{0%{transform:scaleX(0)}10%,94%{transform:none}100%{transform:scaleX(0)}}@keyframes type2{0%,12%{transform:scaleX(0)}22%,94%{transform:none}100%{transform:scaleX(0)}}@keyframes type3{0%,24%{transform:scaleX(0)}34%,94%{transform:none}100%{transform:scaleX(0)}}@keyframes type4{0%,36%{transform:scaleX(0)}48%,94%{transform:none}100%{transform:scaleX(0)}}
+#door{cursor:pointer;outline-offset:6px;-webkit-tap-highlight-color:transparent}#shackle{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}#door.un #shackle{transform:translateY(-9px)}#door:not(.un):hover #shackle{transform:translateY(-3px)}
+.still{position:absolute;z-index:3;left:max(5vw,18px);bottom:0;height:34px;padding:0;border:0;background:none;color:var(--ink);font:600 14px Figtree,sans-serif;cursor:pointer}.still::before{content:"";position:absolute;inset:-10px -12px 0}.still:hover{text-decoration:underline}
+.sk,.co{position:relative}.wave{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(22px,3.4vw,44px);overflow:hidden;pointer-events:none}.wave svg{display:block;width:200%;height:100%;animation:flow 16s linear infinite}.wave svg+svg{position:absolute;inset:0 auto auto 0;opacity:.4;animation-duration:25s;animation-direction:reverse}@keyframes flow{to{transform:translateX(-50%)}}
+.sk .wave{fill:var(--deep)}.co .wave{fill:var(--sun)}#work,#certificates{padding-bottom:clamp(84px,11vw,140px)}
+.btn,.job button{transition:transform .25s cubic-bezier(.3,1.5,.5,1)}.btn:hover:not(:disabled){transform:translateY(-2px)}.btn:active:not(:disabled){transform:scale(.97)}
+.job{transition:transform .4s cubic-bezier(.2,1.3,.4,1)}.job:hover{transform:translateY(-6px)}
+dialog[open]{animation:rise .4s cubic-bezier(.2,1.2,.4,1)}@keyframes rise{from{opacity:0;transform:translateY(28px) scale(.97)}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.steps li:not(:last-child)::after{transform-origin:top;animation:grow linear both;animation-timeline:view();animation-range:entry 60% cover 42%}@keyframes grow{from{transform:scaleY(0)}}}}
+.calm .hero *,.calm .wave *{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<div id="site">
+<header class="hero"><div class="in">
+<nav aria-label="Main"><b>Joseph Abdulazeez</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="split">
+<div class="say"><h1>Hello, I’m Joseph. Come on in.</h1>
+<p>I’m a software engineer, now studying cyber security. I’ve built and supported systems for teams in Nigeria and the UK, and I like explaining tech in a way that makes sense.</p>
+<div class="go"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Get in touch</a></div></div>
+<svg class="scene" viewBox="0 0 640 600" role="group" aria-label="A blue front door with a padlock. Behind it, a lit room with a desk and a screen of code.">
+<defs><linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0b8"/><stop offset="1" stop-color="#ffd34d"/></linearGradient><clipPath id="room"><path d="M300 210h176v356H300z"/></clipPath></defs>
+<path d="M-30 566C-14 470 24 392 70 384c20-3 34 4 50 14v168z" fill="var(--rock)"/>
+<g class="cloud" style="animation-delay:-46s;animation-duration:80s"><path d="M0 0a26 26 0 0 1 26-26 38 38 0 0 1 72-6 24 24 0 0 1 28 32z" transform="translate(0 200) scale(1)"/></g><g class="cloud" style="animation-delay:-20s;animation-duration:105s"><path d="M0 0a26 26 0 0 1 26-26 38 38 0 0 1 72-6 24 24 0 0 1 28 32z" transform="translate(0 70) scale(1.35)"/></g><g class="cloud" style="animation-delay:-88s;animation-duration:120s"><path d="M0 0a26 26 0 0 1 26-26 38 38 0 0 1 72-6 24 24 0 0 1 28 32z" transform="translate(0 300) scale(0.7)"/></g>
+<path d="M110 96h1400v470H110z" fill="var(--wall)"/><path d="M110 96h1400v34H110z" fill="var(--wall2)"/><path d="M76 62h1400v36H76z" fill="var(--trim)"/>
+<path d="M282 192h212v374H282z" fill="var(--trim)"/>
+<g clip-path="url(#room)"><path d="M300 210h176v356H300z" fill="url(#lit)"/><path d="M300 506h176v60H300z" fill="#e9a93a"/>
+<g class="lamp"><path d="M388 200v54" stroke="#0a2463" stroke-width="4"/><path d="M358 280a30 28 0 0 1 60 0z" fill="#1557d6"/><circle cx="388" cy="283" r="9" fill="#fff"/></g>
+<rect x="338" y="326" width="112" height="76" rx="7" fill="#0a2463"/><path d="M384 402h20v20h-20z" fill="#0a2463"/>
+<g class="code" stroke="#8fd0ff" stroke-width="6" stroke-linecap="round"><path d="M352 344h28M400 344h16"/><path d="M364 358h44"/><path d="M364 372h22M400 372h32"/><path d="M352 386h36" stroke="#ffd34d"/></g>
+<path d="M322 420h170v13H322z" fill="#b8661f"/><path d="M334 433h12v98h-12zM458 433h12v98h-12z" fill="#94501a"/><path d="M430 420v-14h16v14z" fill="#fff"/></g>
+<path id="spill" d="M300 566h176l70 34H190z" fill="#ffd34d" opacity=".8"/>
+<g transform="translate(300 574)"><path d="M10 0h160l24 24H-14z" fill="#0a2463"/><text x="90" y="18" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="700" font-size="18" fill="#fff">welcome</text></g>
+<g id="door" role="button" tabindex="0" aria-label="Front door" aria-expanded="true"><path d="M300 210h176v356H300z" fill="transparent"/><path id="dl" d="M300 210 186 176v424l114-34z" fill="var(--door)"/><path id="dp" d="M276 236l-66-17v140l66-2zM276 386l-66 3v164l66-17z" fill="var(--door2)"/><path id="de" d="M186 176l5 1.500v421l-5 1.500z" fill="var(--trim)" opacity=".7"/>
+<g id="lock" transform="translate(204 378) scale(.8 1.1)"><g transform="translate(-25 -27)"><path id="shackle" d="M10 14V0a15 15 0 0 1 30 0v14" fill="none" stroke="#e8f4ff" stroke-width="7"/><rect y="12" width="50" height="42" rx="9" fill="#ffd34d"/><path d="M38 12h3a9 9 0 0 1 9 9v24a9 9 0 0 1-9 9h-3z" fill="#e9a93a"/><circle cx="24" cy="29" r="6" fill="#0a2463"/><path d="M21 31h6l2 13h-10z" fill="#0a2463"/></g></g></g>
+<g><rect x="526" y="222" width="150" height="150" fill="var(--trim)"/><rect x="538" y="234" width="126" height="126" fill="url(#lit)"/><path d="M596 234h8v126h-8zM538 290h126v8H538z" fill="var(--trim)"/><path d="M516 370h170v14H516z" fill="var(--trim)"/></g>
+<g fill="var(--leaf)"><path class="lf" d="M556 520c-34-20-40-60-30-84 24 14 34 44 30 84z"/><path class="lf" d="M560 520c-6-44 4-84 26-104 16 30 6 76-26 104z"/><path class="lf" d="M564 522c10-34 36-54 62-54-2 30-28 52-62 54z"/></g><path d="M524 514h76l-10 56h-56z" fill="#fff"/><path d="M572 514h28l-10 56h-22z" fill="#c9e0f7"/>
+</svg></div></div><button class="still" id="still" type="button">Pause motion</button></header>
+<main>
+<section class="band" id="work"><div class="in"><div class="head"><div><h2>Things I’ve worked on</h2><p>Open any of these to see the work itself.</p></div><button class="btn" id="add" type="button" hidden>Add a project</button></div>
+<div id="list"></div><p id="say" role="status"></p></div>
+<dialog id="dlg" aria-labelledby="dh"><form id="f" novalidate><h3 id="dh">Add a project</h3>
+<label for="u">Link<input id="u" inputmode="url" autocomplete="off" placeholder="https://"></label>
+<label for="t">Name<input id="t" maxlength="80" autocomplete="off"></label>
+<label for="k">Type<select id="k"><option>Software</option><option>Website</option><option>Cyber security</option><option>Write-up</option><option>Video</option><option>Code</option><option>Other</option></select></label>
+<label for="d"><span>What it is and what you did <small>(optional)</small></span><textarea id="d" maxlength="400"></textarea></label>
+<label class="tick" for="top"><input id="top" type="checkbox">Show this one first</label>
+<p id="err" role="alert" hidden></p>
+<div class="acts"><button class="btn" id="save">Add project</button><button class="btn alt" id="no" type="button">Cancel</button><button class="btn" id="rm" type="button">Remove</button></div></form></dialog></section>
+<section class="band sk" id="skills"><div class="wave" aria-hidden="true"><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg></div><div class="in"><h2>What I can help with</h2><div class="cols">
+<div><h3>Technical</h3><ul><li>Full stack development</li><li>Networking</li><li>Hardware support</li><li>Technical support and troubleshooting</li><li>Microsoft Office and job systems</li></ul></div>
+<div><h3>Helpdesk</h3><ul><li>Ticket logging and management</li><li>Prioritising work within SLA</li><li>High-volume call handling</li><li>Fast-paced helpdesk operations</li></ul></div>
+<div><h3>People</h3><ul><li>Clear customer communication</li><li>Scheduling and coordinating engineers</li><li>Supporting field staff on site</li><li>Problem-solving and decision-making</li></ul></div></div></div></section>
+<section class="band" id="experience"><div class="in"><h2 style="margin-bottom:36px">Where I’ve worked</h2>
+<article class="role"><p class="when">Mar 2024 – Jan 2026<span>Harpenden, UK</span></p><div><h3>Code Ninjas</h3><p>Teacher Assistant, part-time</p><ul><li>Coordinated with engineers during office moves so tasks finished safely and on schedule.</li><li>Linked clients and field teams, clarifying requirements and sharing updates.</li><li>Helped plan, schedule and manage project timelines.</li><li>Gave engineers on-site support to keep downtime low.</li></ul></div></article>
+<article class="role"><p class="when">Sep 2024 – Sep 2025<span>Dartford, UK</span></p><div><h3>Russell-Fewins</h3><p>IT Relocation and Technical Support, part-time</p><ul><li>Gave calm, clear support to customers and users in a high-pressure environment.</li><li>Logged every issue in the helpdesk system with accurate details and priority.</li><li>Guided customers through solutions and kept technical staff informed.</li></ul></div><p class="fig"><b>250+</b>calls handled a day</p></article>
+<article class="role"><p class="when">Jul 2021 – Sep 2023<span>Abuja, Nigeria</span></p><div><h3>Global Harmony Envoy International Initiative</h3><p>Associate Developer / Full Stack Developer</p><ul><li>Delivered IT support to 100+ staff, on site and remote, resolving 20+ tickets a week.</li><li>Managed onboarding, offboarding, device setup and account access.</li><li>Logged, updated and closed support requests, keeping users informed.</li></ul></div><p class="fig"><b>90%</b>fixed first time</p></article>
+<article class="role"><p class="when">Jul 2019 – Jun 2020<span>Abuja, Nigeria</span></p><div><h3>Sprouts Labels Ltd</h3><p>Junior Developer / IT Support</p><ul><li>Provided daily troubleshooting for 40+ staff.</li><li>Documented solutions to recurring issues.</li><li>Installed hardware and software and helped staff with system issues.</li></ul></div><p class="fig"><b>20%</b>fewer repeat tickets</p></article></div></section>
+<section class="band ce" id="certificates"><div class="in"><h2>What I’m learning</h2><div class="two">
+<div><h3>Cyber security path</h3><ul class="steps"><li class="ok">Microsoft Azure Fundamentals<small>AZ-900</small></li><li>Microsoft Security, Compliance and Identity<small>SC-900, in view</small></li><li>CompTIA Network+<small>In view</small></li><li>CompTIA Security+<small>In view</small></li><li>EC-Council Certified Ethical Hacker<small>Version 13, in view</small></li></ul></div>
+<div><h3>Education</h3><ul style="margin-bottom:36px"><li>University of Bedfordshire, United Kingdom</li></ul><h3>Other certificates</h3><ul><li>Effective Management Skills in Modern Organizations</li><li>iCreate Africa Technical Team Manager</li><li>TechWiz Empowering IT</li></ul></div></div></div></section>
+</main>
+<footer class="band co" id="contact"><div class="wave" aria-hidden="true"><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg></div><div class="in"><div><h2>Say hello</h2><p>Have a role, a project or a question? Email is the best way to reach me.</p><a class="mail" href="mailto:Josephoyoku@gmail.com">Josephoyoku@gmail.com</a></div><div class="go"><button class="btn" id="cp" type="button">Copy email</button><a class="btn" href="https://github.com/HecticBiver" target="_blank" rel="noopener">GitHub</a></div></div></footer>
+</div>
+<script type="application/json" id="data">[{"id":"github","title":"My GitHub","url":"https://github.com/HecticBiver","kind":"Code","desc":"All my public code in one place, under the name HecticBiver."}]</script>
+<script id="app">{
+const $=i=>document.getElementById(i);
+// Copy the untouched page first: saving rebuilds the whole document from it.
+const parts={site:$('site').outerHTML,css:$('css').textContent,app:$('app').textContent,title:document.title,meta:document.querySelector('meta[name="claude:search"]').content,font:document.querySelector('link[href*="fonts.googleapis"]').getAttribute('href')};
+const items=JSON.parse($('data').textContent);
+let art=null,edit=null,busy=false,sure=false;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const link=s=>{s=s.trim();if(!s)return null;if(!/^[a-z][a-z\d+.-]*:\/\//i.test(s))s='https://'+s;try{const u=new URL(s);return /^https?:$/.test(u.protocol)&&u.hostname.includes('.')&&!u.username?u.href:null}catch{return null}};
+const host=u=>{try{const x=new URL(u);return(x.hostname.replace(/^www\./,'')+x.pathname).replace(/\/$/,'')}catch{return u}};
+const draw=()=>{$('list').innerHTML=items.map(p=>`<article class="job${art?' can':''}"><p class="kind">${esc(p.kind)}</p><h3><a href="${esc(link(p.url)||'#work')}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>${p.desc?`<p>${esc(p.desc)}</p>`:''}<span class="host">${esc(host(p.url))}</span>${art?`<button type="button" data-id="${esc(p.id)}" aria-label="Edit ${esc(p.title)}">Edit</button>`:''}</article>`).join('')||'<p class="none">New projects are on the way.</p>'};
+const page=list=>`<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(parts.title)}</title>
+<meta name="claude:search" content="${esc(parts.meta)}">
+<link rel="stylesheet" href="${esc(parts.font)}">
+<style id="css">${parts.css}</style>
+</head>
+<body>
+${parts.site}
+<script type="application/json" id="data">${JSON.stringify(list).replace(/</g,'\\u003c')}<\/script>
+<script id="app">${parts.app}<\/script>
+</body>
+</html>`;
+const fail=m=>{$('err').textContent=m;$('err').hidden=!m};
+const open=(p,v)=>{edit=p||null;sure=false;fail('');$('dh').textContent=p?'Edit project':'Add a project';$('save').textContent=p?'Save changes':'Add project';$('rm').hidden=!p;$('rm').textContent='Remove';
+ v=v||(p?{u:p.url,t:p.title,k:p.kind,d:p.desc||'',top:items[0]===p}:{u:'',t:'',k:'Software',d:'',top:false});for(const i of['u','t','k','d'])$(i).value=v[i];$('top').checked=v.top;$('dlg').showModal()};
+const send=async list=>{if(busy)return;busy=true;for(const i of['save','rm','no'])$(i).disabled=true;$('save').textContent='Saving…';
+ try{await art.publish(page(list));items.splice(0,items.length,...list);draw();$('dlg').close();$('say').textContent='Saved.'}
+ catch(e){const c=e?.code||e?.name||'';fail(/conflict/.test(c)?'The page changed in another tab. Reload, then try again.':/grant|writer/.test(c)?'Only the owner of this page can change projects.':'That didn’t save. Check your connection and try again.');$('save').textContent=edit?'Save changes':'Add project'}
+ busy=false;for(const i of['save','rm','no'])$(i).disabled=false};
+$('add').onclick=()=>open();$('no').onclick=()=>$('dlg').close();$('dlg').addEventListener('cancel',e=>busy&&e.preventDefault());
+$('list').onclick=e=>{const b=e.target.closest('button[data-id]');if(b)open(items.find(p=>p.id===b.dataset.id))};
+$('f').onsubmit=e=>{e.preventDefault();const url=link($('u').value),title=$('t').value.trim();
+ if(!url){fail('Enter a full web link, such as https://github.com/you/project.');return $('u').focus()}
+ if(!title){fail('Give the project a name.');return $('t').focus()}
+ const p={id:edit?.id||'p'+Date.now().toString(36),title,url,kind:$('k').value,desc:$('d').value.trim()};
+ let list=edit?items.map(x=>x===edit?p:x):[...items,p];if($('top').checked)list=[p,...list.filter(x=>x!==p)];fail('');send(list)};
+$('rm').onclick=()=>{if(!sure){sure=true;$('rm').textContent='Yes, remove it';return}send(items.filter(x=>x!==edit))};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText('Josephoyoku@gmail.com');$('cp').textContent='Email copied'}catch{$('cp').textContent='Select the email to copy'}setTimeout(()=>$('cp').textContent='Copy email',2500)};
+draw();
+// The front door: a real hinge at x=300, turned by a spring. 0 is shut, 123 degrees is wide open.
+const calm=matchMedia('(prefers-reduced-motion:reduce)'),WIDE=123*Math.PI/180,door=$('door');let ang=0,vel=0,goal=0,raf=0,last=0,timer=0;
+const at=(u,v)=>{const x=176*u,k=923/(923-x*Math.sin(ang));return[300+x*Math.cos(ang)*k,388+(v*356-178)*k]};
+const poly=(a,b,c,d)=>'M'+[[a,c],[b,c],[b,d],[a,d]].map(p=>at(...p).map(n=>n.toFixed(1)).join(' ')).join('L')+'z';
+const hang=()=>{$('dl').setAttribute('d',poly(0,1,0,1));$('dp').setAttribute('d',poly(.17,.76,.07,.45)+poly(.17,.76,.53,.93));$('de').setAttribute('d',poly(.965,1,0,1));
+ const a=at(.8,.5),b=at(.88,.5),t=at(.84,.45),w=at(.84,.55);$('lock').setAttribute('transform',`translate(${((a[0]+b[0])/2).toFixed(1)} 388) scale(${Math.max(.04,Math.abs(b[0]-a[0])/14.08).toFixed(3)} ${((w[1]-t[1])/35.6).toFixed(3)})`);
+ $('spill').setAttribute('opacity',(.8*Math.min(1,Math.max(0,ang/1.6))).toFixed(2))};
+const tick=now=>{let dt=Math.min(.034,(now-last)/1000||.016);last=now;for(let i=0;i<2;i++){vel+=((goal-ang)*16-vel*5.2)*dt/2;ang+=vel*dt/2;if(ang<0){ang=0;vel=-vel*.25}}
+ if(Math.abs(goal-ang)<.002&&Math.abs(vel)<.01){ang=goal;vel=0;raf=0}else raf=requestAnimationFrame(tick);hang();if(!raf&&!goal)door.classList.remove('un')};
+const swing=o=>{clearTimeout(timer);door.setAttribute('aria-expanded',o);const go=()=>{goal=o?WIDE:0;if(calm.matches){ang=goal;vel=0;hang();door.classList.toggle('un',o)}else if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}};
+ if(o){door.classList.add('un');timer=setTimeout(go,calm.matches?0:380)}else go()};
+const flip=()=>swing(door.getAttribute('aria-expanded')!=='true');
+door.onclick=flip;door.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+if(calm.matches){ang=goal=WIDE;hang();door.classList.add('un');$('still').hidden=true}else{door.setAttribute('aria-expanded','false');hang();timer=setTimeout(()=>swing(true),900)}
+$('still').onclick=()=>{$('still').textContent=$('site').classList.toggle('calm')?'Play motion':'Pause motion'};
+// Only the owner (or an editor) gets the Add and Edit buttons.
+const hot=window.claude?.hot;let back=null;
+const revive=()=>{if(back&&art){const b=back;back=null;const p=items.find(x=>x.id===b.id);if(!b.id||p)open(p,b.v)}};
+hot?.snapshot?.(()=>$('dlg').open&&!busy?{id:edit?.id||'',v:{u:$('u').value,t:$('t').value,k:$('k').value,d:$('d').value,top:$('top').checked}}:{});
+const start=d=>{if(d?.v){back=d;revive()}};hot?.ready?hot.ready(start):start(hot?.data);
+(async()=>{const c=window.claude;if(!c?.use)return;const[a,u]=await Promise.all([c.use('artifact'),c.use('user')]);if(!a)return;if(u&&!((await u.isOwner())||(await u.canEdit())))return;art=a;$('add').hidden=false;draw();revive()})().catch(()=>{});
+}</script>
+</body>
+</html>
