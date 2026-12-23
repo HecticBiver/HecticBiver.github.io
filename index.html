@@ -108,12 +108,12 @@ dialog[open]{animation:rise .4s cubic-bezier(.2,1.2,.4,1)}@keyframes rise{from{o
 <g fill="var(--leaf)"><path class="lf" d="M556 520c-34-20-40-60-30-84 24 14 34 44 30 84z"/><path class="lf" d="M560 520c-6-44 4-84 26-104 16 30 6 76-26 104z"/><path class="lf" d="M564 522c10-34 36-54 62-54-2 30-28 52-62 54z"/></g><path d="M524 514h76l-10 56h-56z" fill="#fff"/><path d="M572 514h28l-10 56h-22z" fill="#c9e0f7"/>
 </svg></div></div><button class="still" id="still" type="button">Pause motion</button></header>
 <main>
-<section class="band" id="work"><div class="in"><div class="head"><div><h2>Things I’ve worked on</h2><p>Open any of these to see the work itself.</p></div><button class="btn" id="add" type="button" hidden>Add a project</button></div>
+<section class="band" id="work"><div class="in"><div class="head"><div><h2>Things I’ve worked on</h2><p>Open any of these to see the code on GitHub.</p></div><button class="btn" id="add" type="button" hidden>Add a project</button></div>
 <div id="list"></div><p id="say" role="status"></p></div>
 <dialog id="dlg" aria-labelledby="dh"><form id="f" novalidate><h3 id="dh">Add a project</h3>
 <label for="u">Link<input id="u" inputmode="url" autocomplete="off" placeholder="https://"></label>
 <label for="t">Name<input id="t" maxlength="80" autocomplete="off"></label>
-<label for="k">Type<select id="k"><option>Software</option><option>Website</option><option>Cyber security</option><option>Write-up</option><option>Video</option><option>Code</option><option>Other</option></select></label>
+<label for="k">Type<select id="k"><option>Software</option><option>Game</option><option>Desktop app</option><option>Website</option><option>Cyber security</option><option>Write-up</option><option>Video</option><option>Code</option><option>Other</option></select></label>
 <label for="d"><span>What it is and what you did <small>(optional)</small></span><textarea id="d" maxlength="400"></textarea></label>
 <label class="tick" for="top"><input id="top" type="checkbox">Show this one first</label>
 <p id="err" role="alert" hidden></p>
@@ -133,7 +133,12 @@ dialog[open]{animation:rise .4s cubic-bezier(.2,1.2,.4,1)}@keyframes rise{from{o
 </main>
 <footer class="band co" id="contact"><div class="wave" aria-hidden="true"><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path d="M0 30C200 4 400 4 600 30S1000 56 1200 30S1600 4 1800 30S2200 56 2400 30V60H0z"/></svg></div><div class="in"><div><h2>Say hello</h2><p>Have a role, a project or a question? Email is the best way to reach me.</p><a class="mail" href="mailto:Josephoyoku@gmail.com">Josephoyoku@gmail.com</a></div><div class="go"><button class="btn" id="cp" type="button">Copy email</button><a class="btn" href="https://github.com/HecticBiver" target="_blank" rel="noopener">GitHub</a></div></div></footer>
 </div>
-<script type="application/json" id="data">[{"id":"github","title":"My GitHub","url":"https://github.com/HecticBiver","kind":"Code","desc":"All my public code in one place, under the name HecticBiver."}]</script>
+<script type="application/json" id="data">[{"id": "tomato", "title": "Tomato puzzle game", "url": "https://github.com/HecticBiver/Tomato-Game-With-Api", "kind": "Game", "desc": "A browser game where you solve picture puzzles against a 20-second timer. It loads each puzzle from an API and keeps score. Built with JavaScript."},
+{"id": "anime", "title": "Anime search site", "url": "https://github.com/HecticBiver/AnimeWebsite-", "kind": "Website", "desc": "Search for any anime, then open it to see its score, genres and trailer. Built with React and live data from the Jikan API."},
+{"id": "calculator", "title": "Scientific calculator", "url": "https://github.com/HecticBiver/Calculator-Maker", "kind": "Desktop app", "desc": "A desktop calculator with standard and scientific modes, including trigonometry, powers and logs. Built with Java."},
+{"id": "timer", "title": "Two-hour timer", "url": "https://github.com/HecticBiver/2hr_Timer", "kind": "Website", "desc": "A countdown timer with start, stop and restart buttons and a dark mode. Built with HTML, CSS and JavaScript."},
+{"id": "guess", "title": "Number guessing game", "url": "https://github.com/HecticBiver/Number-Guessing-Game-java-project", "kind": "Game", "desc": "Guess a number from 1 to 100. It tells you to go higher or lower and counts your tries. Built with Java."},
+{"id": "github", "title": "My GitHub", "url": "https://github.com/HecticBiver", "kind": "Code", "desc": "All my public code in one place, under the name HecticBiver."}]</script>
 <script id="app">{
 const $=i=>document.getElementById(i);
 // Copy the untouched page first: saving rebuilds the whole document from it.
